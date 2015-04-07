@@ -39,7 +39,7 @@ angular.module('sample', ['adf']);
 
 ## Structures
 
-Structures are sets of rows and columns and they describe how the widgets are placed on the dashboard. You could write your own structures or you can use the existing [structure base package](https://github.com/sdorra/adf-structures-base).
+Structures are sets of rows and columns, they describe how the widgets are placed on the dashboard. You could write your own structures or you can use the existing [structure base package](https://github.com/sdorra/adf-structures-base).
 
 ### Use structure base package
 
