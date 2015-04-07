@@ -5,9 +5,6 @@ The adf consists of 3 parts:
 * The framework itself
 * Structures
 * and widgets
-
-The widgets are the content of the dashboard, they can render any type of content.
-
 To get started you need the framework, at least one structure and at least one widget.
 
 ## Framework
@@ -41,7 +38,7 @@ angular.module('sample', ['adf']);
 
 ## Structures
 
-Structures are sets of rows and columns and they describe how the widgets are placed on the dashboard. You could write your own structures or you can use the existing structure base package.
+Structures are sets of rows and columns and they describe how the widgets are placed on the dashboard. You could write your own structures or you can use the existing [structure base package](https://github.com/sdorra/adf-structures-base).
 
 ### Use structure base package
 
@@ -82,4 +79,29 @@ angular.module('sample', ['adf'])
         }]
       });
   });
+```
+
+## Widgets
+
+The widgets are the content of the dashboard, they can render any type of content. You can choose your widgets from the [set of existing widgets](http://bower.io/search/?q=adf-widget) or you can write your own.
+
+### Use existing widget
+
+Install widget with bower:
+
+```bash
+bower install adf-widget-clock --save-dev
+```
+
+Include it and its dependencies in your index.html:
+
+```html
+<link href="bower_components/adf-widget-clock/dist/adf-widget-clock.min.css" rel="stylesheet">
+<script type="text/javascript" src="bower_components/adf-widget-clock/dist/adf-widget-clock.min.js"></script>
+```
+
+Add the dependency to your angular module:
+
+```javascript
+angular.module('sample', ['adf', 'adf.structures.base', 'adf.widget.clock']);
 ```
