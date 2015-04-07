@@ -13,7 +13,7 @@ To get started you need the framework, at least one structure and at least one w
 The framework contains the services and directives to render the dashboard. The dashboard can be installed with bower, just execute the following command:
 
 ```bash
-bower install angular-dashboard-framework --save-dev
+bower install angular-dashboard-framework --save
 ```
 
 Include the framework and its dependencies in your index.html:
@@ -46,7 +46,7 @@ Structures are sets of rows and columns, they describe how the widgets are place
 Install the base package with bower:
 
 ```bash
-bower install adf-structures-base --save-dev
+bower install adf-structures-base --save
 ```
 
 Include it in your index.html:
@@ -91,7 +91,7 @@ The widgets are the content of the dashboard, they can render any type of conten
 Install widget with bower:
 
 ```bash
-bower install adf-widget-clock --save-dev
+bower install adf-widget-clock --save
 ```
 
 Include it and its dependencies in your index.html:
