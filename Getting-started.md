@@ -5,6 +5,7 @@ The adf consists of 3 parts:
 * The framework itself
 * Structures
 * and widgets
+
 To get started you need the framework, at least one structure and at least one widget.
 
 ## Framework
@@ -104,4 +105,14 @@ Add the dependency to your angular module:
 
 ```javascript
 angular.module('sample', ['adf', 'adf.structures.base', 'adf.widget.clock']);
+```
+
+### Build your own widget
+
+The simplest way to build your own widget is the use of the [adf-widget yeoman generator](https://github.com/sdorra/generator-adf-widget).
+
+## Add the dashboard to your page
+
+```html
+<adf-dashboard name="mydashboard" collapsible="true" structure="6-6" adf-model="model" />
 ```
