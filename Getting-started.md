@@ -61,7 +61,7 @@ Add the dependency to your module:
 angular.module('sample', ['adf', 'adf.structures.base']);
 ```
 
-### Define you own structure
+### Define your own structure
 
 The other option is to define your own structures. The following example defines a structure with one row and two columns with the same size:
 
