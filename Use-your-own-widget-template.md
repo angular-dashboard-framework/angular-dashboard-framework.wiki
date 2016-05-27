@@ -14,7 +14,7 @@ You must use all of the ng-attributes from the default widget template in order 
 * angular-dashboard-framework\src\templates\widget-title.html
 * angular-dashboard-framework\src\templates\widget.html 
 
-is concatenated into one single template with some custom markup.
+is concatenated into one single template with some custom markup and css.
 
 ```html
 <div adf-id="{{definition.wid}}" adf-widget-type="{{definition.type}}" ng-class="widgetClasses(widget, definition)" class="porlet block-flat">
@@ -49,3 +49,6 @@ is concatenated into one single template with some custom markup.
 	</div>
 </div>
 ```
+
+...and outputs this unqiue look of angular-dashboard-framework
+![custom-tmpl-edit](https://cloud.githubusercontent.com/assets/7448249/15530202/4a29e044-2253-11e6-9cee-f55d56081d4a.PNG)
