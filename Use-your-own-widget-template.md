@@ -14,7 +14,7 @@ You must use all of the ng-attributes from the default widget template in order 
 * angular-dashboard-framework\src\templates\widget-title.html
 * angular-dashboard-framework\src\templates\widget.html 
 
-is concatenated into one single template.
+is concatenated into one single template with some custom markup.
 
 ```html
 <div adf-id="{{definition.wid}}" adf-widget-type="{{definition.type}}" ng-class="widgetClasses(widget, definition)" class="porlet block-flat">
