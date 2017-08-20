@@ -29,6 +29,7 @@ Include the framework and its dependencies in your index.html:
 <script type="text/javascript" src="bower_components/angular-bootstrap/ui-bootstrap.js"></script>
 <script type="text/javascript" src="bower_components/angular-bootstrap/ui-bootstrap-tpls.js"></script>
 <script type="text/javascript" src="bower_components/angular-dashboard-framework/dist/angular-dashboard-framework.js"></script>
+<script type="text/javascript" src="bower_components/angular-dashboard-framework/dist/angular-dashboard-framework-tpls.js"></script>
 ```
 
 Add the adf module to the list of your required angular modules:
